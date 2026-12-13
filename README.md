@@ -17,7 +17,10 @@ fails, the memo says so and marks the check `UNKNOWN` — it never guesses.
 Built for the Superteam Earn **Long Tail: AI Agents with Coingecko Data** track
 (sponsor: CoinGecko), December 2026.
 
-![Verdict and snapshot](screenshots/01-verdict-and-snapshot.png)
+**Demo video (76 seconds):** https://youtu.be/qXCa-DhFK3A — a real run on
+BONK, from verdict and safety score through the nine checks to the source
+ledger. Real example memos generated from live data are in
+[`examples/`](examples/).
 
 ## Quick start
 
@@ -137,9 +140,15 @@ examples/        real memos generated from live data
 test/            unit tests for the scoring rules
 ```
 
-## Screenshots
+## See it run
 
-![Full memo](screenshots/02-full-memo.png)
+- **Demo video:** https://youtu.be/qXCa-DhFK3A
+- **Example memos (live data):** [`examples/bonk-memo.md`](examples/bonk-memo.md)
+  (95/100, LOWER RISK) and [`examples/usdc-memo.md`](examples/usdc-memo.md)
+  (84/100)
+- **Web demo:** open [`demo/index.html`](demo/index.html) in any browser — it
+  renders a real CLI-generated memo and can render any `--json` output you
+  paste into it.
 
 ## Limitations, honestly
 
