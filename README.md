@@ -17,6 +17,8 @@ fails, the memo says so and marks the check `UNKNOWN` — it never guesses.
 Built for the Superteam Earn **Long Tail: AI Agents with Coingecko Data** track
 (sponsor: CoinGecko), December 2026.
 
+**Live demo:** https://ddlpng.github.io/mintmemo/ — a real generated memo in the browser.
+
 **Demo video (76 seconds):** https://youtu.be/qXCa-DhFK3A — a real run on
 BONK, from verdict and safety score through the nine checks to the source
 ledger. Real example memos generated from live data are in
